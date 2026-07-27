@@ -1,0 +1,21 @@
+for configureing the username and email
+checking git was installed or not:
+     git --version
+
+username:
+    git config --global user.name 'your name'
+email:
+    git config --global user.email 'your emailid which you have utilized for creating github account'  
+  
+Clone the repo:
+    git clone 'unique resource locator'
+
+
+After creating the file
+
+step1: Add to git
+     git add name fo the files/.(all the files to be added)
+step 2: commit the changes with comment
+     git commit -m 'comment'
+step 3: push the code to github
+     git push           
