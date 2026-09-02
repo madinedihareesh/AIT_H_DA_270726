@@ -51,7 +51,7 @@ d=Dog()
 person(d)
 person(D)'''
 
-class outter:
+'''class outter:
     def __init__(self):
         self.I=self.inner()
     def display(self):
@@ -62,4 +62,4 @@ class outter:
             print('This is a inner class')  
 
 O=outter()
-O.inner().show()
+O.inner().show()'''
